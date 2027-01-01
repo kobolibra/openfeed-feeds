@@ -190,7 +190,7 @@ jobs:
     - uses: actions/checkout@v4
       with:
         repository: kobolibra/openfeed-runtime
-        ref: c79524707434cd2f030e348f02b35081045c5097
+        ref: a3bcce99df8179687a15a5419a64223ebe0ab27e
         path: runtime
         ssh-key: ${{ secrets.OPENFEED_RUNTIME_KEY }}
         persist-credentials: false
